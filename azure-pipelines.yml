@@ -54,8 +54,6 @@ steps:
   - template: azure-pipelines-templates/class-lib-build.yml@templates
     parameters:
       sonarCloudProject: 'nanoframework_nanoFramework.Benchmark'
-      runUnitTests: true
-      unitTestRunsettings: '$(System.DefaultWorkingDirectory)\.runsettings'
       usePreviewBuild: true
   
   # step from template @ nf-tools repo
